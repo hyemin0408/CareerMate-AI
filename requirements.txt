@@ -1,0 +1,17 @@
+# CareerMate AI
+
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain[mcp]
+langgraph
+langchain-text-splitters
+faiss-cpu
+pypdf
+pydantic
+python-dotenv
+tzdata
+slack_bolt
+langsmith
+langchain-openai
